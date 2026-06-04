@@ -37,9 +37,19 @@ Here you can either create new assets, sequences, shots and shot tasks. You can 
 
 All tasks require a name. Tasks should be in snake case such as these examples: "fireFx", "kingRobe", "shot0010"
 ## Assigning Tasks
-
+1. Select the Assignment tab in the main Pixie Dust window.
+2. Select either Assets or Sequence/Shot from the drop-down menu.
+3. Select a user.
+4. Select an asset/shot task. These tasks should be the items further to the right/the deepest children within the list.
+5. Press either toggle assignment or toggle progress to change the state of assignment or progress respectively.
 ## Saving
-
+1. Select Save tool in your shelf. 
+2. Choose a file version by using checking the checkbox to get the next available version or unchecking it to select your own version.
+3. Press the save button.
 ## Publishing
+1. Select Publish tool in your shelf. 
+2. Choose what files you want to export by clicking their checkboxes.
+Note that some files, like ".mb for Maya, will always remain checked.
+3. Press the Publish button.
 
 
