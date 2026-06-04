@@ -4,14 +4,19 @@
 ## Maya
 As of right now, Maya is the default app for creating and assigning tasks. In the2 future, a standalone app will be developed.
 1. Create a new shelf called "PixieDust".
+This can be done by clicking the cog icon at the left of the shelves and pressing "New Shelf".
+<img width="2179" height="712" alt="new_shelf" src="https://github.com/user-attachments/assets/a0c32603-0a9d-4d13-8436-0b788eecb1e7" />
 2. Find the maya_tools folder.
-This should be _test_
+This should be _test_ for the ALA 2026 Friday short film.
 3. Open up the Script Editor.
 This can be done by either clicking the icon in bottom-left corner of the application 
 OR 
 Going into the following tabs: Windows -> General Editors -> Script Editor
+<img width="3840" height="2074" alt="script_editor" src="https://github.com/user-attachments/assets/8d04d121-334f-45a0-80fd-e14fb12fd348" />
 4. Drag maya_production_tool into bottom part of the Script Editor. 
 Ensure that it is in Python. If it isn't you can change the interpreter by clicking the + button and selecting Python.
+<img width="753" height="660" alt="new_interpreter" src="https://github.com/user-attachments/assets/8af639e5-d725-4437-be20-70f6521e540a" />
 5. Click the Save Script to Shelf button at the top of the Script Editor window and name the shelf item "Pixie Dust."
+<img width="1334" height="662" alt="save_script" src="https://github.com/user-attachments/assets/35c0a9b8-897f-4d37-90e0-9f21c16522f9" />
 6. Repeat steps 4 and 5 for maya_save_tool and maya_publish_tool.
 Name these as "Save Pixie Dust" and "Publish Pixie Dust" respectively.
