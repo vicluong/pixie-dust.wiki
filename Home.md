@@ -29,3 +29,13 @@ Ensure that it is in Python. If it isn't you can change the interpreter by click
 
 6. Repeat steps 4 and 5 for maya_save_tool and maya_publish_tool.
 Name these as "Save Pixie Dust" and "Publish Pixie Dust" respectively.
+
+## Creating Tasks
+
+## Assigning Tasks
+
+## Saving
+
+## Publishing
+
+
