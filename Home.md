@@ -2,7 +2,7 @@
 
 # Getting Started
 ## Maya
-As of right now, Maya is the default app for creating and assigning tasks. In the2 future, a standalone app will be developed.
+As of right now, Maya 2025 is the default app for creating and assigning tasks. In the future, a standalone app will be developed.
 1. Create a new shelf called "PixieDust".
 
 This can be done by clicking the cog icon at the left of the shelves and pressing "New Shelf".
@@ -45,7 +45,7 @@ All tasks require a name. Tasks should be in snake case such as these examples: 
 ## Saving
 1. Select Save tool in your shelf. 
 2. Choose a file version by using checking the checkbox to get the next available version or unchecking it to select your own version.
-3. Press the save button.
+3. Press the Save button.
 ## Publishing
 1. Select Publish tool in your shelf. 
 2. Choose what files you want to export by clicking their checkboxes.
