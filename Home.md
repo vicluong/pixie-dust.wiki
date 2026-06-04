@@ -67,6 +67,8 @@ Note that some files, like ".mb for Maya, will always remain checked.
 3. Press the Publish button.
 
 # Troubleshooting
+Try restarting Maya before doing anything else.
+
 Should all else fail, you can directly create, work on and save files within the directories they should be within.
 
 _**AVOID CHANGING THE NAMES OF THINGS.**_ Just create another version of it under a different name rather than renaming.
