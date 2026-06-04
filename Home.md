@@ -11,7 +11,7 @@ This can be done by clicking the cog icon at the left of the shelves and pressin
 
 2. Find the maya_tools folder.
 
-This should be _"/mnt/ala/mav/2026/sandbox/friday_short_film/pixie_dust/pixie-dust/schemas/maya_tools/"_ for the ALA 2026 Friday short film.
+This should be _/mnt/ala/mav/2026/sandbox/friday_short_film/pixie_dust/pixie-dust/schemas/maya_tools/_ for the ALA 2026 Friday short film.
 
 3. Open up the Script Editor.
 
