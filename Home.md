@@ -31,14 +31,14 @@ Ensure that it is in Python. If it isn't you can change the interpreter by click
 Name these as "Save Pixie Dust" and "Publish Pixie Dust" respectively.
 
 ## Creating Tasks
-In the main Pixie Dust tool, go the Creation tab.
-
-Here you can either create new assets, sequences, shots and shot tasks. You can navigate between asset-related tasks and shot-related tasks by using the drop-down menu in the top-left of the window.
-
-All tasks require a name. Tasks should be in snake case such as these examples: "fireFx", "kingRobe", "shot0010"
+1. Select the Creation tab in the main Pixie Dust window.
+2. Select either Assets or Sequence/Shot from the drop-down menu in the top-left of the window.
+3. Type in a name for the type of folder you want to create.
+4. Creating shots and shot tasks require that you select a sequence or shot department to the right.
+All tasks/folders require a name. Tasks/folders should be in camel case such as these examples: "fireFx", "kingRobe", "shot0010"
 ## Assigning Tasks
 1. Select the Assignment tab in the main Pixie Dust window.
-2. Select either Assets or Sequence/Shot from the drop-down menu.
+2. Select either Assets or Sequence/Shot from the drop-down menu in the top-left of the window.
 3. Select a user.
 4. Select an asset/shot task. These tasks should be the items further to the right/the deepest children within the list.
 5. Press either toggle assignment or toggle progress to change the state of assignment or progress respectively.
