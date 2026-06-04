@@ -1,8 +1,9 @@
 # What can Pixie Dust do?
 
 # Getting Started
-## Maya
 As of right now, Maya 2025 is the default app for creating and assigning tasks. In the future, a standalone app will be developed.
+
+## Maya
 1. Create a new shelf called "PixieDust".
 
 This can be done by clicking the cog icon at the left of the shelves and pressing "New Shelf".
