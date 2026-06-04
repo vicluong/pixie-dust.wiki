@@ -67,9 +67,12 @@ Note that some files, like ".mb for Maya, will always remain checked.
 3. Press the Publish button.
 
 # Troubleshooting
+## General
 Try restarting Maya before doing anything else.
 
 Should all else fail, you can directly create, work on and save files within the directories they should be within.
 
 _**AVOID CHANGING THE NAMES OF THINGS.**_ Just create another version of it under a different name rather than renaming.
+## Error when saving
+You might encounter related to Flow Production Tracking/PTR/Tank. This is just because your current scene isn't a part of the normal ALA pipeline. Your work should be saved just fine so you can ignore that error.
 
