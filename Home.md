@@ -28,8 +28,8 @@ Ensure that it is in Python. If it isn't you can change the interpreter by click
 5. Click the Save Script to Shelf button at the top of the Script Editor window and name the shelf item "Pixie Dust."
 <img width="650" height="330" alt="save_script" src="https://github.com/user-attachments/assets/35c0a9b8-897f-4d37-90e0-9f21c16522f9" />
 
-6. Repeat steps 4 and 5 for maya_save_tool and maya_publish_tool.
-Name these as "Save Pixie Dust" and "Publish Pixie Dust" respectively.
+6. Repeat steps 4 and 5 for maya_save_tool and maya_publish_tool in the same folder.
+Name these as "Save - Pixie Dust" and "Publish - Pixie Dust" respectively.
 
 ## Creating Tasks
 1. Select the Creation tab in the main Pixie Dust window.
