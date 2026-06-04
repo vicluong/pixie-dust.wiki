@@ -1,5 +1,3 @@
-# What can Pixie Dust do?
-
 # Getting Started
 As of right now, Maya 2025 is the default app for creating and assigning tasks. In the future, a standalone app will be developed.
 
