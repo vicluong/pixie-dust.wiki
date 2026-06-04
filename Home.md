@@ -45,6 +45,19 @@ All tasks/folders require a name. Tasks/folders should be in camel case such as 
 3. Select a user.
 4. Select an asset/shot task. These tasks should be the items further to the right/the deepest children within the list.
 5. Press either toggle assignment or toggle progress to change the state of assignment or progress respectively.
+## Creating files
+1. Select the Production tab in the main Pixie Dust window.
+2. Select either the Assets or Shots / Sequences tab depending on what you want to open.
+3. Click on the task you want to see the version of on the left of the window.
+4. Click New File.
+
+Note: When creating a new file, you will be given a file that is the v0000 of that task. Save using the Save shelf tool to increment to v0001 afterwards.
+## Opening files
+1. Select the Production tab in the main Pixie Dust window.
+2. Select either the My Tasks, Assets or Shots / Sequences tab depending on what you want to open.
+3. Click on the task you want to see the version of on the left of the window.
+4. Click on the version of the task you want to open.
+5. Click Open File.
 ## Saving
 1. Select Save tool in your shelf. 
 2. Choose a file version by using checking the checkbox to get the next available version or unchecking it to select your own version.
@@ -55,4 +68,8 @@ All tasks/folders require a name. Tasks/folders should be in camel case such as 
 Note that some files, like ".mb for Maya, will always remain checked.
 3. Press the Publish button.
 
+# Troubleshooting
+Should all else fail, you can directly interact and work on the files themselves within the directories.
+
+AVOID CHANGING THE NAMES OF THINGS. Just create another version of it under a different name rather than renaming.
 
