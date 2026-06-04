@@ -69,5 +69,5 @@ Note that some files, like ".mb for Maya, will always remain checked.
 # Troubleshooting
 Should all else fail, you can directly interact and work on the files themselves within the directories.
 
-AVOID CHANGING THE NAMES OF THINGS. Just create another version of it under a different name rather than renaming.
+_**AVOID CHANGING THE NAMES OF THINGS.**_ Just create another version of it under a different name rather than renaming.
 
