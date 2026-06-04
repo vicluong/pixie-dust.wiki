@@ -31,7 +31,11 @@ Ensure that it is in Python. If it isn't you can change the interpreter by click
 Name these as "Save Pixie Dust" and "Publish Pixie Dust" respectively.
 
 ## Creating Tasks
+In the main Pixie Dust tool, go the Creation tab.
 
+Here you can either create new assets, sequences, shots and shot tasks. You can navigate between asset-related tasks and shot-related tasks by using the drop-down menu in the top-left of the window.
+
+All tasks require a name. Tasks should be in snake case such as these examples: "fireFx", "kingRobe", "shot0010"
 ## Assigning Tasks
 
 ## Saving
