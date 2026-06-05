@@ -28,8 +28,8 @@ Ensure that it is in Python. If it isn't you can change the interpreter by click
 5. Click the Save Script to Shelf button at the top of the Script Editor window and name the shelf item "Pixie Dust."
 <img width="650" height="330" alt="save_script" src="https://github.com/user-attachments/assets/35c0a9b8-897f-4d37-90e0-9f21c16522f9" />
 
-6. Repeat steps 4 and 5 for maya_save_tool and maya_publish_tool in the same folder.
-Name these as "Save - Pixie Dust" and "Publish - Pixie Dust" respectively.
+6. Repeat steps 4 and 5 for maya_save_tool, maya_publish_tool and maya_import_tool in the same folder.
+Name these as "Save - Pixie Dust", "Publish - Pixie Dust" and "Import - Pixie Dust" respectively.
 
 ## Creating Tasks
 1. Select the Creation tab in the main Pixie Dust window.
@@ -60,6 +60,8 @@ Note: When creating a new file, you will be given a file that is the v0000 of th
 1. Select Save tool in your shelf. 
 2. Choose a file version by using checking the checkbox to get the next available version or unchecking it to select your own version.
 3. Press the Save button.
+### Flow Error When Saving
+You might encounter related to Flow Production Tracking/PTR/Tank. This is just because your current scene isn't a part of the normal ALA pipeline. Your work should be saved just fine so you can ignore that error.
 ## Publishing
 1. Select Publish tool in your shelf. 
 2. Choose what files you want to export by clicking their checkboxes.
@@ -73,6 +75,4 @@ Try restarting Maya before doing anything else.
 Should all else fail, you can directly create, work on and save files within the directories they should be within.
 
 _**AVOID CHANGING THE NAMES OF THINGS.**_ Just create another version of it under a different name rather than renaming.
-## Flow Error When Saving
-You might encounter related to Flow Production Tracking/PTR/Tank. This is just because your current scene isn't a part of the normal ALA pipeline. Your work should be saved just fine so you can ignore that error.
 
