@@ -3,7 +3,7 @@ As of right now, Maya 2025 is the default app for creating and assigning tasks. 
 
 As of right now, _**please save and publish by using the Save and Publish tools only.**_
 
-_**DO NOT USE THE SHOTGRID TOOLS WE USE NORMALLY.**_
+Also, _**DO NOT USE THE SHOTGRID TOOLS WE USE NORMALLY.**_ We want to avoid influencing the ALA pipeline as much as possible. To distinguish between the two of them, Pixie Dust has a much simpler UI compared to ShotGrid.
 
 ## Maya
 1. Create a new shelf called "PixieDust".
