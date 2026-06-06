@@ -3,7 +3,7 @@ As of right now, Maya 2025 is the default app for creating and assigning tasks. 
 
 As of right now, _**please save and publish by using the Save and Publish tools only.**_
 
-_**DO NOT USE THE SHOTGRID TOOLS WE USE NORMALLY. **_
+_**DO NOT USE THE SHOTGRID TOOLS WE USE NORMALLY.**_
 
 ## Maya
 1. Create a new shelf called "PixieDust".
