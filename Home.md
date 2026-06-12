@@ -77,4 +77,7 @@ Try restarting Maya before doing anything else.
 Should all else fail, you can directly create, work on and save files within the directories they should be within.
 
 _**AVOID CHANGING THE NAMES OF THINGS.**_ Just create another version of it under a different name rather than renaming.
+## What do I do if I have files I worked on but not through Pixie Dust?
+For all tasks, there is a separate folder beside `wip` and `publishes` called `manual`. Place it in there. There will be UI in the future to see those files in the main production UI but for now there is none. 
 
+For the time being, you can try manually renaming it yourself to fit the next available version within wip. DO NOT change anything else.
