@@ -30,8 +30,8 @@ Ensure that it is in Python. If it isn't you can change the interpreter by click
 5. Click the Save Script to Shelf button at the top of the Script Editor window and name the shelf item "Pixie Dust."
 <img width="650" height="330" alt="save_script" src="https://github.com/user-attachments/assets/35c0a9b8-897f-4d37-90e0-9f21c16522f9" />
 
-6. Repeat steps 4 and 5 for maya_save_tool, maya_publish_tool and maya_import_tool in the same folder.
-Name these as "Save - Pixie Dust", "Publish - Pixie Dust" and "Import - Pixie Dust" respectively.
+6. Repeat steps 4 and 5 for maya_save_tool, maya_publish_tool, maya_import_tool, maya_reload_tool in the same folder.
+Name these as "Save - Pixie Dust", "Publish - Pixie Dust", "Import - Pixie Dust" and "Reload- Pixie Dust" respectively.
 
 ## Creating Tasks
 1. Select the Creation tab in the main Pixie Dust window.
@@ -69,12 +69,19 @@ You might encounter related to Flow Production Tracking/PTR/Tank. This is just b
 2. Choose what files you want to export by clicking their checkboxes.
 Note that some files, like ".mb for Maya, will always remain checked.
 3. Press the Publish button.
-
+## Reloading
+This tool should be used if there is a problem with the pipeline. If this fails, restart your DCC.
+1. Select Publish tool in your shelf. 
+2. Choose what files you want to export by clicking their checkboxes.
+Note that some files, like ".mb for Maya, will always remain checked.
+3. Press the Publish button.
 # Troubleshooting
 ## General
-Try restarting Maya before doing anything else.
+Use the Reload tool before anything else.
 
-Should all else fail, you can directly create, work on and save files within the directories they should be within.
+Try restarting your DCC if that fails.
+
+Should all else fail, you can directly create, work on and save files within the directories they should be within / work in the manual folders.
 
 _**AVOID CHANGING THE NAMES OF THINGS.**_ Just create another version of it under a different name rather than renaming.
 ## What do I do if I have files I worked on but not through Pixie Dust?
