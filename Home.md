@@ -81,10 +81,13 @@ Use the Reload tool before anything else.
 
 Try restarting your DCC if that fails.
 
-Should all else fail, you can directly create, work on and save files within the directories they should be within / work in the manual folders.
+Should all else fail, you can work within the manual folders.
 
 _**AVOID CHANGING THE NAMES OF THINGS.**_ Just create another version of it under a different name rather than renaming.
+## What happens if there aren't folders for my task?
+Ask the production team to make one for you. They know the proper naming system so don't name it yourself. For the meantime, there is a manual folder next to the assets and sequences folders in _/mnt/ala/mav/2026/sandbox/friday_short_film/03_production/_
+
 ## What do I do if I have files I worked on but not through Pixie Dust?
 For all tasks, there is a separate folder beside `wip` and `publishes` called `manual`. Place it in there. There will be UI in the future to see those files in the main production UI but for now there is none. 
 
-For the time being, you can try manually renaming it yourself to fit the next available version within wip. DO NOT change anything else.
+You could try manually renaming it yourself to fit the next available version within wip but I would advise against it. Ask your TDs or producers to do that for you. DO NOT change anything else.
